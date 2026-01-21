@@ -62,7 +62,7 @@ document.addEventListener('DOMContentLoaded', () => {
         openNameModalBtn.style.display = 'none';
 
         // Use html2canvas to take screenshot
-        // We wait 200ms to ensure the UI has updated
+        // We wait 100ms to ensure the UI has updated
         setTimeout(() => {
             html2canvas(ticketCard, {
                 backgroundColor: null, // Transparent
