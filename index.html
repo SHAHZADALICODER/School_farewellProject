@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farewell 2026 | Safa Inter College</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Great+Vibes&family=Poppins:wght@300;500;600&family=Rozha+One&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+<body>
+
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+
+    <div class="stage" id="mainStage">
+        
+        <header class="main-header">
+            <h1 class="school-name">Farewell Party Ticket<br> <span class="hindi">विदाई पार्टी टिकट</span></h1>
+            <p class="subtitle">Class of 12th <span class="separator">|</span> <span class="hindi">कक्षा 12वीं</span></p>
+        </header>
+
+        <div class="envelope-container" id="envelope">
+            <div class="envelope-body">
+                <div class="wax-seal">S</div>
+            </div>
+            <div class="envelope-flap"></div>
+            <div class="instruction">
+                Get Your Ticket <br> <span class="hindi">अपना टिकट प्राप्त करें</span>
+            </div>
+        </div>
+        
+        <div class="footer-design">Designed By SHAHZAD ALI</div>
+
+    </div>
+
+    <div class="overlay" id="overlay">
+        <div class="ticket glass-effect" id="ticketCard">
+            <button class="close-btn" id="closeBtn">&times;</button>
+            
+            <div class="ticket-header">
+                <span class="ticket-stub-text">OFFICIAL ENTRY</span>
+                <span class="ticket-stub-text">2026</span>
+            </div>
+
+            <div class="ticket-content">
+                <h3 class="ticket-school-name">SAFA INTER COLLEGE</h3>
+                
+                <div class="top-decoration">✨ FAREWELL PARTY ✨</div>
+                <div class="hindi-decoration">विदाई समारोह</div>
+                
+                <h2 class="event-title">GOLDEN TICKET</h2>
+
+                <div class="guest-name-box" id="guestNameDisplay">
+                    Student Name
+                </div>
+
+                <div class="info-grid">
+                    <div class="info-item">
+                        <span class="icon">📅</span>
+                        <div class="text">
+                            <strong>XX/02/2026</strong>
+                            <span class="hindi-sm">फरवरी 2026</span>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">⏰</span>
+                        <div class="text">
+                            <strong>10:00 AM</strong>
+                            <span class="hindi-sm">सुबह 10 बजे</span>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">📍</span>
+                        <div class="text">
+                            <strong>In The School</strong>
+                            <span class="hindi-sm">स्कूल परिसर में</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-msg">
+                    "Every ending is a new beginning"
+                </div>
+            </div>
+
+            <button class="download-action-btn" id="openNameModalBtn">
+                Download Ticket ⬇
+            </button>
+        </div>
+    </div>
+
+    <div class="input-dialog-overlay" id="inputDialog">
+        <div class="dialog-box">
+            <h3>Personalize Ticket</h3>
+            <p>Enter your name to generate your pass</p>
+            <input type="text" id="studentNameInput" placeholder="Ex: Shahzad Ali" autocomplete="off">
+            <div class="dialog-buttons">
+                <button id="cancelInputBtn" class="btn-cancel">Cancel</button>
+                <button id="generateBtn" class="btn-confirm">Get Ticket</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
